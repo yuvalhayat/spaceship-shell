@@ -1,0 +1,11 @@
+# QML language server configuration
+.qmlls.ini
+
+# Qt Creator user-specific files
+*.qmlproject.user
+*.pro.user
+
+# Temporary files
+*.swp
+*~
+.DS_Store
