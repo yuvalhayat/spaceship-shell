@@ -4,6 +4,7 @@
         <file>shell/components/Panel.qml</file>
         <file>shell/shell.qml</file>
         <file>shell/theme/Colors.qml</file>
+        <file>shell/theme/Fonts.qml</file>
         <file>spaceship-shell.qmlproject</file>
     </qresource>
 </RCC>
