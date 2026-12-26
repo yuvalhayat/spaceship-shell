@@ -12,11 +12,7 @@ FloatingWindow {
     implicitWidth: 1100
     implicitHeight: 700
 
-    Colors {
-        id: palette
-    }
-
-    color: palette.background
+    color: Colors.background
 
     Bridge {
         anchors.fill: parent

@@ -14,4 +14,6 @@ Project {
     ImageFiles {
         directory: "."
     }
+
+    mainUiFile: "shell/theme/Typography.qml"
 }

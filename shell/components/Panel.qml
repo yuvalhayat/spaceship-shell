@@ -2,17 +2,13 @@
 import QtQuick
 import "../theme"
 
+
 Rectangle {
     id: root
 
-    // Our centralized palette
-    Colors {
-        id: palette
-    }
-
     // Configurable appearance
-    property color panelColor: palette.panel
-    property color outlineColor: palette.outline
+    property color panelColor: Colors.background
+    property color outlineColor: Colors.panelOutline
     property int outlineWidth: 1
     property real cornerRadius: 0
 
