@@ -5,11 +5,16 @@ import "../theme"
 Item {
     id: root
 
-    width: 1100
-    height: 700
+    //width: 1920
+    //height: 1080
+
 
     Rectangle {
-        anchors.fill: parent
+
+        anchors.top: parent.top
+        anchors.right: parent.right
+        anchors.left: parent.left
+        anchors.bottom: parent.bottom
         color: "#070D16"
 
         Row {
@@ -40,7 +45,6 @@ Item {
                     width: 80
                     height: 60
                     labelTop: "test"
-                    labelBottom: "niced"
 
                     //will get value from ButtonType
                     type : InterfaceButton.ButtonType.Toggle

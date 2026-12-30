@@ -5,7 +5,7 @@ import QtQuick
 QtObject {
     //general
     readonly property color background: "#000000"
-    readonly property color backgroundHover: "#000000" //need to change
+    readonly property color backgroundHover: "#000020" //need to change
 
     readonly property color panelOutline: "#639bff"
 

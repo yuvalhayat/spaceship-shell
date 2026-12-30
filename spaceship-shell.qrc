@@ -2,6 +2,7 @@
     <qresource>
         <file>shell/components/Bridge.qml</file>
         <file>shell/components/InterfaceButton.qml</file>
+        <file>shell/components/InterfaceMenu.qml</file>
         <file>shell/components/Outline.qml</file>
         <file>shell/components/Panel.qml</file>
         <file>shell/shell.qml</file>

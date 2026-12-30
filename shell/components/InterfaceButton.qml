@@ -21,7 +21,8 @@ Item {
         BottomOpen
     }
 
-    property int borderWidth: 6
+
+    property int borderWidth: 2
     /*
     the string that appear in the button
     if the button is of type navigation,the string appear on top of the arrow
